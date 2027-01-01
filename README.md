@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Projet Systèmes Répartis — Simulation Météo Distribuée avec GPU
 
 **Sujet 11 — Guide pratique de reproduction**
@@ -565,3 +566,6 @@ print(cp.cuda.runtime.getDeviceProperties(0)['name'])
 Master d'Excellence en Intelligence Artificielle
 Faculté des Sciences Ben M'Sik — Université Hassan II de Casablanca
 Année universitaire 2025–2026
+=======
+# simulation-meteo-distribuee
+>>>>>>> b934535124b76e638504298504d508517b67b9f8
